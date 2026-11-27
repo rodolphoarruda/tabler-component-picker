@@ -6,6 +6,10 @@ component to see its unique id, then copy clean `HTML` — or, for chart cards, 
 
 Source: `tabler-component-picker.js` (~22 KB, no build step, no dependencies).
 
+> Built for [Tabler](https://tabler.io/admin-template) — if this tool saves you time,
+> please consider purchasing the Tabler admin template and its add-ons. It directly
+> supports the author and keeps this excellent work going.
+
 ## Intended use — the micro workflow
 
 Tabler ships hundreds of polished components, but lifting the *right one* into your
